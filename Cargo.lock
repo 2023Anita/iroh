@@ -3106,7 +3106,7 @@ dependencies = [
 [[package]]
 name = "netwatch"
 version = "0.19.0"
-source = "git+https://github.com/n0-computer/net-tools?branch=Frando%2Fignore-transient-error#d2e09ae9f82d914b99e0aac312d7b71c33dc05a0"
+source = "git+https://github.com/n0-computer/net-tools?branch=main#6206b741825e28f5037f3db5d474dc8a5c3a13bd"
 dependencies = [
  "atomic-waker",
  "bytes",
@@ -3711,8 +3711,7 @@ dependencies = [
 [[package]]
 name = "portmapper"
 version = "0.19.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ccc716c56a0a50f7e4e25f41446419599d47c6197cc5c9858174220e97c272e6"
+source = "git+https://github.com/n0-computer/net-tools?branch=main#6206b741825e28f5037f3db5d474dc8a5c3a13bd"
 dependencies = [
  "base64",
  "bytes",
